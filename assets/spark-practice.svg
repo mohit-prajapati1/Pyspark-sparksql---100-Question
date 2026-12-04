@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260" role="img" aria-labelledby="title desc">
+<title id="title">PySpark and Spark SQL — 100 interview labs</title><desc id="desc">An original dark blue banner with orange connected data nodes.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101d32"/><stop offset="1" stop-color="#203950"/></linearGradient></defs>
+<rect width="1100" height="260" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke="#ff8655" stroke-width="3"><path d="M865 62L950 130 865 198M950 130L1030 70M950 130L1030 190"/><rect x="845" y="42" width="40" height="40" rx="8"/><rect x="845" y="178" width="40" height="40" rx="8"/><rect x="930" y="110" width="40" height="40" rx="8" fill="#ff8655"/><rect x="1010" y="50" width="40" height="40" rx="8"/><rect x="1010" y="170" width="40" height="40" rx="8"/></g>
+<g font-family="Arial, sans-serif"><text x="55" y="52" fill="#ffad82" font-size="16" font-weight="bold" letter-spacing="3">DATA ENGINEERING / INTERVIEW LABS</text><text x="55" y="112" fill="#fff" font-size="48" font-weight="bold">PySpark + Spark SQL</text><text x="55" y="165" fill="#dbe8f3" font-size="31">100 hands-on Databricks challenges</text><text x="55" y="214" fill="#a7c0d8" font-size="19">Write it. Validate it. Explain how Spark runs it.</text></g></svg>
